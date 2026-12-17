@@ -1,0 +1,7 @@
+Choose a license for this store and replace this file with its text.
+
+Each model also declares its own license in store.toml (`license = "..."`, an SPDX expression such as
+"CC-BY-4.0" or "MIT"); the catalog shows it to everyone who pulls the model. This file covers the rest of
+the repository.
+
+The example model in models/example-pls/ is released under CC0-1.0. Delete it when you add your own models.
