@@ -1,7 +1,5 @@
 # openmodels model store
 
-> **Preview:** `openmodels-hub` isn't on PyPI yet, so the commands below won't work until its first release.
-
 A model store is a GitHub repository of [openmodels](https://github.com/openmodels-dev/openmodels) files and
 the catalog that describes them. Anyone who can read the repository can pull its models, checked against the
 catalog before they're used:
