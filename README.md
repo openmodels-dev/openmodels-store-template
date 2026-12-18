@@ -1,4 +1,4 @@
-# openmodels model store
+# <img src="logoOpenmodels_store.svg" alt="" width="96" align="top" />&nbsp;&nbsp;&nbsp;openmodels model store
 
 A model store is a GitHub repository of [openmodels](https://github.com/openmodels-dev/openmodels) files and
 the catalog that describes them. Anyone who can read the repository can pull its models, checked against the
